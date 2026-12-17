@@ -1,0 +1,14 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Todo module summarizeTasks формирует корректную сводку по задачам (с проверкой снимком) 1`] = `
+{
+  "active": 2,
+  "done": 1,
+  "titles": [
+    "Спроектировать API",
+    "Покрыть тестами",
+    "Настроить CI",
+  ],
+  "total": 3,
+}
+`;
